@@ -2,7 +2,7 @@
 
 # $${\color{pink}SOBRE \space MIM}$$
 
-Iniciando minha jornada na área de tecnologia, aprendendo os fundamentos de programação e construindo meus primeiros projetos.
+Iniciando minha jornada na área de tecnologia, aprendendo e construindo.
 
 <p>
   <a href="https://www.linkedin.com/in/maria-eduarda-nunes-86b341343/">
